@@ -1,1 +1,1 @@
-ML_EDA_PROJECT
+This project performs a comprehensive Exploratory Data Analysis (EDA) of PM2.5 and meteorological data in Astana from 2018-2024. It covers data cleaning, outlier detection, and in-depth analysis of seasonal, diurnal trends, and correlations with weather factors, providing key insights into air quality dynamics through informative visualizations
